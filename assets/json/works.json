@@ -30,6 +30,10 @@
     "detailsMainTextSp": { "text01": "PROJECT TITLE ONE" },
     "detailsMainDescSp": { "text01": "A short description of the project." },
     "hambergerMenuImg": { "url": "/images/poster-asovision.webp", "width": 1280, "height": 796 },
+    "aboutImages": {
+      "img01": { "url": "/images/poster-asovision.webp", "width": 560, "height": 410 },
+      "img02": { "url": "/images/poster-asovision.webp", "width": 560, "height": 410 }
+    },
     "client": "Personal",
     "freeArea": "<p>Project description here.</p>",
     "contentsImg": [
@@ -69,6 +73,10 @@
     "detailsMainTextSp": { "text01": "PROJECT TITLE TWO" },
     "detailsMainDescSp": { "text01": "A short description of the project." },
     "hambergerMenuImg": { "url": "/images/poster-basta.webp", "width": 1280, "height": 801 },
+    "aboutImages": {
+      "img01": { "url": "/images/poster-basta.webp", "width": 560, "height": 410 },
+      "img02": { "url": "/images/poster-basta.webp", "width": 560, "height": 410 }
+    },
     "client": "Personal",
     "freeArea": "<p>Project description here.</p>",
     "contentsImg": [
@@ -108,6 +116,10 @@
     "detailsMainTextSp": { "text01": "PROJECT TITLE THREE" },
     "detailsMainDescSp": { "text01": "A short description of the project." },
     "hambergerMenuImg": { "url": "/images/poster-frontier.webp", "width": 1280, "height": 804 },
+    "aboutImages": {
+      "img01": { "url": "/images/poster-frontier.webp", "width": 560, "height": 410 },
+      "img02": { "url": "/images/poster-frontier.webp", "width": 560, "height": 410 }
+    },
     "client": "Personal",
     "freeArea": "<p>Project description here.</p>",
     "contentsImg": [
