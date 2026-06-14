@@ -1,0 +1,22 @@
+[
+  {
+    "list01": { "link": "https://github.com/maaulln", "text": "GITHUB" },
+    "list02": { "link": "https://x.com/malac324", "text": "TWITTER" },
+    "list03": { "link": "https://instagram.com/maaulln", "text": "INSTAGRAM" },
+    "mainTitle": {
+      "title": "MAAULLN",
+      "link": "mailto:maaullntech@gmail.com",
+      "subtitle": "maaullntech@gmail.com"
+    }
+  },
+  {
+    "list01": { "link": "https://github.com/Maaulln", "text": "GITHUB" },
+    "list02": { "link": "https://x.com/malac324", "text": "TWITTER" },
+    "list03": { "link": "https://instagram.com/maaulln", "text": "INSTAGRAM" },
+    "mainTitle": {
+      "title": "MAAULLN",
+      "link": "mailto:maaullntech@gmail.com",
+      "subtitle": "maaullntech@gmail.com"
+    }
+  }
+]

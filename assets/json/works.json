@@ -1,0 +1,119 @@
+[
+  {
+    "id": "asovision",
+    "title": {
+      "full": "PROJECT TITLE ONE",
+      "short": "PT1"
+    },
+    "pickup": {
+      "pickupFlag": true,
+      "color01": "#1a1a2e",
+      "color02": "#4a4a6e",
+      "text": [{ "text01": "Description", "text02": "of project one." }],
+      "title": [{ "text01": "PROJECT", "text02": "ONE" }]
+    },
+    "siteColor": {
+      "bodyContentsColor": "#0a0a0a",
+      "allTextColor": "#ffffff",
+      "mvTextColor": "#ffffff",
+      "shadowColor": "rgba(0,0,0,0.4)"
+    },
+    "desc": "A creative frontend project.",
+    "projectNum": { "rotate": -3, "xspeed": 0.3, "yspeed": 0.2 },
+    "siteLink": "https://example.com",
+    "heroImg": {
+      "pc": { "url": "/images/poster-asovision.webp", "width": 1280, "height": 796 },
+      "sp": { "url": "/images/poster-asovision.webp" }
+    },
+    "detailsMainTextPc": { "text01": "PROJECT", "text02": "TITLE ONE" },
+    "detailsMainDescPc": { "text01": "A short description", "text02": "of the project." },
+    "detailsMainTextSp": { "text01": "PROJECT TITLE ONE" },
+    "detailsMainDescSp": { "text01": "A short description of the project." },
+    "hambergerMenuImg": { "url": "/images/poster-asovision.webp", "width": 1280, "height": 796 },
+    "client": "Personal",
+    "freeArea": "<p>Project description here.</p>",
+    "contentsImg": [
+      { "fieldId": "full",    "object": { "url": "/images/poster-asovision.webp", "width": 1280, "height": 796 } },
+      { "fieldId": "default", "object": { "url": "/images/poster-asovision.webp", "width": 1280, "height": 796 } },
+      { "fieldId": "default", "object": { "url": "/images/poster-asovision.webp", "width": 1280, "height": 796 } }
+    ]
+  },
+  {
+    "id": "basta",
+    "title": {
+      "full": "PROJECT TITLE TWO",
+      "short": "PT2"
+    },
+    "pickup": {
+      "pickupFlag": true,
+      "color01": "#2d1b4e",
+      "color02": "#6d3b8e",
+      "text": [{ "text01": "Description", "text02": "of project two." }],
+      "title": [{ "text01": "PROJECT", "text02": "TWO" }]
+    },
+    "siteColor": {
+      "bodyContentsColor": "#1a1a2e",
+      "allTextColor": "#e0e0e0",
+      "mvTextColor": "#e0e0e0",
+      "shadowColor": "rgba(0,0,0,0.4)"
+    },
+    "desc": "A creative frontend project.",
+    "projectNum": { "rotate": 2, "xspeed": 0.2, "yspeed": 0.3 },
+    "siteLink": "https://example.com",
+    "heroImg": {
+      "pc": { "url": "/images/poster-basta.webp", "width": 1280, "height": 801 },
+      "sp": { "url": "/images/poster-basta.webp" }
+    },
+    "detailsMainTextPc": { "text01": "PROJECT", "text02": "TITLE TWO" },
+    "detailsMainDescPc": { "text01": "A short description", "text02": "of the project." },
+    "detailsMainTextSp": { "text01": "PROJECT TITLE TWO" },
+    "detailsMainDescSp": { "text01": "A short description of the project." },
+    "hambergerMenuImg": { "url": "/images/poster-basta.webp", "width": 1280, "height": 801 },
+    "client": "Personal",
+    "freeArea": "<p>Project description here.</p>",
+    "contentsImg": [
+      { "fieldId": "full",    "object": { "url": "/images/poster-basta.webp", "width": 1280, "height": 801 } },
+      { "fieldId": "default", "object": { "url": "/images/poster-basta.webp", "width": 1280, "height": 801 } },
+      { "fieldId": "default", "object": { "url": "/images/poster-basta.webp", "width": 1280, "height": 801 } }
+    ]
+  },
+  {
+    "id": "frontier",
+    "title": {
+      "full": "PROJECT TITLE THREE",
+      "short": "PT3"
+    },
+    "pickup": {
+      "pickupFlag": true,
+      "color01": "#0d2137",
+      "color02": "#1d5177",
+      "text": [{ "text01": "Description", "text02": "of project three." }],
+      "title": [{ "text01": "PROJECT", "text02": "THREE" }]
+    },
+    "siteColor": {
+      "bodyContentsColor": "#16213e",
+      "allTextColor": "#f0f0f0",
+      "mvTextColor": "#f0f0f0",
+      "shadowColor": "rgba(0,0,0,0.4)"
+    },
+    "desc": "A creative frontend project.",
+    "projectNum": { "rotate": -1, "xspeed": 0.25, "yspeed": 0.15 },
+    "siteLink": "https://example.com",
+    "heroImg": {
+      "pc": { "url": "/images/poster-frontier.webp", "width": 1280, "height": 804 },
+      "sp": { "url": "/images/poster-frontier.webp" }
+    },
+    "detailsMainTextPc": { "text01": "PROJECT", "text02": "TITLE THREE" },
+    "detailsMainDescPc": { "text01": "A short description", "text02": "of the project." },
+    "detailsMainTextSp": { "text01": "PROJECT TITLE THREE" },
+    "detailsMainDescSp": { "text01": "A short description of the project." },
+    "hambergerMenuImg": { "url": "/images/poster-frontier.webp", "width": 1280, "height": 804 },
+    "client": "Personal",
+    "freeArea": "<p>Project description here.</p>",
+    "contentsImg": [
+      { "fieldId": "full",    "object": { "url": "/images/poster-frontier.webp", "width": 1280, "height": 804 } },
+      { "fieldId": "default", "object": { "url": "/images/poster-frontier.webp", "width": 1280, "height": 804 } },
+      { "fieldId": "default", "object": { "url": "/images/poster-frontier.webp", "width": 1280, "height": 804 } }
+    ]
+  }
+]
